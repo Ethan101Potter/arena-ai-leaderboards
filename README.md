@@ -1,14 +1,4 @@
-# 📊 Arena AI Leaderboards — Daily Snapshots
 
-[![Daily Fetch](https://github.com/oolong-tea-2026/arena-ai-leaderboards/actions/workflows/fetch.yml/badge.svg)](https://github.com/oolong-tea-2026/arena-ai-leaderboards/actions/workflows/fetch.yml)
-![Leaderboards](https://img.shields.io/badge/leaderboards-10-blue)
-![Models](https://img.shields.io/badge/models-300%2B-green)
-![Updated](https://img.shields.io/badge/updated-daily-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
-
-**Auto-updated daily snapshots of every [Arena AI](https://arena.ai/leaderboard/) (formerly LMSYS Chatbot Arena) leaderboard in structured JSON.**
-
-Arena AI doesn't provide a public API. This repo gives you **stable, machine-readable data with historical tracking** — updated automatically via GitHub Actions.
 
 ## 📁 Data Structure
 
@@ -35,7 +25,7 @@ data/
 
 ### REST API (recommended)
 
-Free, no auth needed. Hosted on **[api.wulong.dev](https://api.wulong.dev)**:
+Free, no auth needed. Hosted on 
 
 ```bash
 # List all leaderboards with model counts
